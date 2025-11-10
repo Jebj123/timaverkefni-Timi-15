@@ -1,0 +1,74 @@
+.header-ex {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 700px) {
+  .header-ex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+.gallery img {
+  width: 100%;
+  display: block;
+  border-radius: 0.5rem;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 800px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 500px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+.typo-ex p {
+  font-size: 16px;
+}
+@media (max-width: 1000px) {
+  .typo-ex p {
+    font-size: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .typo-ex p {
+    font-size: 14px;
+  }
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.card {
+  background-color: brown;
+  gap: 1rem;
+}
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 500px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+.footer-ex {
+  display: flex;
+}
+.footer-ex ul {
+  background-color: aliceblue;
+}
+
+@media (max-width: 600px) {
+  .footer-ex {
+    flex-direction: column;
+    align-items: center;
+  }
+}
